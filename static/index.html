@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistente Financeiro</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div id="login-container">
+        <h1>Bem-vindo ao seu Assistente Financeiro</h1>
+        <p>Para começar, por favor, insira seu e-mail.</p>
+        <form id="login-form">
+            <input type="email" id="email-input" placeholder="seuemail@exemplo.com" required>
+            <button type="submit">Entrar</button>
+        </form>
+    </div>
+
+    <div id="chat-container" class="hidden">
+        <div id="chat-messages">
+            </div>
+        <form id="chat-form">
+            <input type="text" id="message-input" placeholder="Digite sua mensagem..." autocomplete="off">
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+    <script src="/static/main.js"></script>
+</body>
+</html>
