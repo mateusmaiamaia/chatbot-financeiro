@@ -1,0 +1,34 @@
+# Ambientes Virtuais do Python
+# Ignora a pasta inteira que contém as bibliotecas instaladas.
+venv/
+.venv/
+env/
+.env/
+
+# Arquivos de Cache e compilados do Python
+# Gerados automaticamente, não devem ser versionados.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos de Banco de Dados
+# Ignora o banco de dados local para não expor dados e porque ele é gerado pelo código.
+*.db
+*.sqlite
+*.sqlite3
+
+# Arquivos de Variáveis de Ambiente
+# CRÍTICO: Nunca envie suas senhas e chaves de API para o GitHub!
+.env
+
+# Configuração de IDEs e Editores de Código
+# Arquivos específicos da sua máquina.
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Arquivos específicos de Sistema Operacional
+.DS_Store
+Thumbs.db
